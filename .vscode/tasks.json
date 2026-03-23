@@ -1,0 +1,63 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Check ADB devices",
+			"type": "shell",
+			"command": "adb",
+			"args": [
+				"devices"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Flutter run android",
+			"type": "shell",
+			"command": "flutter",
+			"args": [
+				"run",
+				"-d",
+				"emulator-5554",
+				"--target",
+				"lib/main.dart"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Git branch check",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"branch",
+				"--show-current"
+			]
+		},
+		{
+			"label": "Git remote check",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"remote",
+				"-v"
+			]
+		},
+		{
+			"label": "Git status short",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"status",
+				"--short"
+			]
+		},
+		{
+			"label": "Git init add commit",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"init"
+			],
+			"isBackground": false
+		}
+	]
+}

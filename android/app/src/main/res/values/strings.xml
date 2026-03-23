@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Parental Control</string>
+    <string name="accessibility_service_description">This service monitors app usage and blocks restricted apps for parental control purposes.</string>
+</resources>
